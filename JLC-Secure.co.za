@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JLC Secure (Pty) Ltd | Independent Security Audits</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+background:#0d0d0d;
+color:white;
+line-height:1.6;
+}
+
+header{
+background:linear-gradient(135deg,#000,#1a1a1a);
+padding:40px 20px;
+text-align:center;
+border-bottom:3px solid #a5a12c;
+}
+
+.logo{
+max-width:280px;
+margin-bottom:20px;
+}
+
+h1{
+font-size:3rem;
+color:#a5a12c;
+margin-bottom:10px;
+}
+
+.hero-text{
+max-width:800px;
+margin:auto;
+font-size:1.2rem;
+}
+
+.btn{
+display:inline-block;
+margin:10px;
+padding:15px 30px;
+background:#a5a12c;
+color:black;
+font-weight:bold;
+text-decoration:none;
+border-radius:5px;
+}
+
+.btn:hover{
+background:white;
+}
+
+section{
+padding:60px 20px;
+max-width:1200px;
+margin:auto;
+}
+
+.section-title{
+text-align:center;
+font-size:2rem;
+margin-bottom:30px;
+color:#a5a12c;
+}
+
+.about{
+text-align:center;
+max-width:900px;
+margin:auto;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#161616;
+padding:25px;
+border:1px solid #a5a12c;
+border-radius:10px;
+}
+
+.card h3{
+color:#a5a12c;
+margin-bottom:15px;
+}
+
+.price{
+font-size:1.5rem;
+font-weight:bold;
+margin-top:15px;
+color:#ffffff;
+}
+
+.why{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.why div{
+background:#161616;
+padding:20px;
+border-left:5px solid #a5a12c;
+}
+
+.contact{
+text-align:center;
+}
+
+.contact-box{
+background:#161616;
+padding:30px;
+border:1px solid #a5a12c;
+border-radius:10px;
+max-width:600px;
+margin:auto;
+}
+
+footer{
+background:black;
+padding:30px;
+text-align:center;
+border-top:3px solid #a5a12c;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+color:white;
+padding:15px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<!-- Replace logo.jpg with your logo file -->
+<img src="logo.jpg" alt="JLC Secure Logo" class="logo">
+
+<h1>JLC Secure (Pty) Ltd</h1>
+
+<p class="hero-text">
+Independent Security Audits & Loss Prevention Consulting
+<br><br>
+Protect your Home, Business, Farm or Construction Site with practical,
+unbiased security assessments.
+</p>
+
+<a href="https://wa.me/27720627563" class="btn">WhatsApp Now</a>
+<a href="#contact" class="btn">Request An Audit</a>
+
+</header>
+
+<section>
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about">
+
+<p>
+JLC Secure provides independent security audits and loss prevention consulting.
+Unlike many security companies, we do not sell alarms, CCTV systems, electric fencing
+or guarding services.
+</p>
+
+<br>
+
+<p>
+Our recommendations are unbiased, practical and focused on helping clients identify
+security weaknesses before criminals do.
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>🏠 Home Security Audit</h3>
+<ul>
+<li>Electric Fences</li>
+<li>Automated Gates</li>
+<li>Alarm Systems</li>
+<li>Burglar Bars</li>
+<li>Access Points</li>
+</ul>
+<div class="price">R950</div>
+</div>
+
+<div class="card">
+<h3>🚧 Construction Site Audit</h3>
+<ul>
+<li>Perimeter Security</li>
+<li>Access Control</li>
+<li>Equipment Protection</li>
+<li>CCTV Coverage</li>
+<li>Material Security</li>
+</ul>
+<div class="price">R1,850</div>
+</div>
+
+<div class="card">
+<h3>🛒 Retail Loss Prevention</h3>
+<ul>
+<li>Shoplifting Prevention</li>
+<li>Till Shortages</li>
+<li>Blind Spot Analysis</li>
+<li>Cash Procedures</li>
+<li>Staff Vulnerabilities</li>
+</ul>
+<div class="price">R1,850</div>
+</div>
+
+<div class="card">
+<h3>🚜 Farm Security Audit</h3>
+<ul>
+<li>Boundary Security</li>
+<li>Livestock Protection</li>
+<li>Equipment Security</li>
+<li>Access Points</li>
+<li>Surveillance Review</li>
+</ul>
+<div class="price">R1,850</div>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Why Choose JLC Secure?</h2>
+
+<div class="why">
+
+<div>✓ Independent & Unbiased Advice</div>
+
+<div>✓ Affordable Security Assessments</div>
+
+<div>✓ Practical Recommendations</div>
+
+<div>✓ Detailed Action Plans</div>
+
+<div>✓ No Product Sales Pressure</div>
+
+<div>✓ Local Service</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact-box">
+
+<h3>Riaan Sonnekus</h3>
+
+<br>
+
+<p><strong>Phone / WhatsApp:</strong></p>
+<p>072 062 7563</p>
+
+<br>
+
+<p><strong>Email:</strong></p>
+<p>rsonnekus3@gmail.com</p>
+
+<br>
+
+<a href="https://wa.me/27720627563" class="btn">
+Send WhatsApp Message
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>JLC Secure (Pty) Ltd</h3>
+
+<p>For Better Living</p>
+
+<br>
+
+<p>
+Identify Risks. Strengthen Security. Protect What Matters Most.
+</p>
+
+</footer>
+
+<a href="https://wa.me/27720627563" class="whatsapp">
+WhatsApp
+</a>
+
+</body>
+</html>
